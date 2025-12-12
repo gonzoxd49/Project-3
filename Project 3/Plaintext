@@ -1,0 +1,9 @@
+staff_app/
+├── app.py
+├── requirements.txt
+├── README.md
+└── templates/
+    ├── base.html       (AI Generated Layout)
+    ├── index.html
+    ├── add_staff.html  (Page 1)
+    └── help.html       (Page 2)

@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+    <h1>Current Employee Directory</h1>
+    <ul>
+        {% for person in staff %}
+            <li>{{ person }}</li>
+        {% endfor %}
+    </ul>
+{% endblock %}
